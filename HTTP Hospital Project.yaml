@@ -1,0 +1,1052 @@
+type: collection.insomnia.rest/5.0
+name: HTTP Hospital
+meta:
+  id: wrk_3ef7fcb41ac24697b4cadb235d843834
+  created: 1758202977139
+  modified: 1758553640851
+  description: ""
+collection:
+  - name: Departments
+    meta:
+      id: fld_9cf44d3f9da049268f0a8fc1307bccd1
+      created: 1758203018483
+      modified: 1758731252624
+      sortKey: -1758203018483
+      description: ""
+    children:
+      - url: http://localhost:3000/departments
+        name: Create
+        meta:
+          id: req_d73e0ff3b2b34c5995dc9f835a1af5f6
+          created: 1758203042566
+          modified: 1758725813488
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047123
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Kardiologiya",
+              "description": "Yurak kasalliklari bo'limi",
+              "phone": "+998901234567",
+              "floor": 3
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/departments
+        name: GetAll
+        meta:
+          id: req_d82480275488410880112571fd028802
+          created: 1758203082847
+          modified: 1758553850353
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047223
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/departments/dept_0bcd5975-bb8c-4fd8-9a9b-837f21d8a861
+        name: GetByID
+        meta:
+          id: req_e3a8b75a182849b6b7b806cdc50474bd
+          created: 1758203803848
+          modified: 1758725902331
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047323
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/departments/dept_6da641b6-7601-4e79-9ecc-9f2f065b2108
+        name: Delete
+        meta:
+          id: req_995b84a5774842159eacbcea7acbc21c
+          created: 1758203881199
+          modified: 1758731579391
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047423
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/departments/dept_6da641b6-7601-4e79-9ecc-9f2f065b2108
+        name: Update
+        meta:
+          id: req_345672770d1f404da1907a0664df7e6b
+          created: 1758205354718
+          modified: 1758556403060
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047523
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Yangilangan Kardiologiya",
+              "description": "Yangilangan tavsif",
+              "phone": "+998901234568",
+              "floor": 3
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/departments/dept_6da641b6-7601-4e79-9ecc-9f2f065b2108/doctors
+        name: GETDeparmentDoctor
+        meta:
+          id: req_4757326576564909a081736e5881163e
+          created: 1758556207666
+          modified: 1758556238685
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047623
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/departments/dept_6da641b6-7601-4e79-9ecc-9f2f065b2108/head-doctor
+        name: GETDeparmentHead-Doctor
+        meta:
+          id: req_4bd9aba285214e1d918fb39f9e0340a3
+          created: 1758556278543
+          modified: 1758556293163
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047573
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Doctors
+    meta:
+      id: fld_7ae23f8bd48547ca8fd07c6810ed8f48
+      created: 1758205615820
+      modified: 1758554065497
+      sortKey: -1758202976419
+      description: ""
+    children:
+      - url: http://localhost:3000/doctors
+        name: Create
+        meta:
+          id: req_84594ffabae84682a3cc0d1f7925d837
+          created: 1758205615823
+          modified: 1758726043795
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047123
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "first_name": "Aziz",
+              "last_name": "Karimov",
+              "specialization": "Kardiolog",
+              "phone": "+998901234507",
+              "email": "azizbek@hospital.uz",
+              "department_id": "dept_3b788be8-5375-40e7-a273-6103f2fcac19",
+              "license_number": "DOC123406",
+              "is_head": false
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/doctors
+        name: GetAll
+        meta:
+          id: req_efbda20c421f49c8aa4eae3572048d77
+          created: 1758205615826
+          modified: 1758657199197
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047223
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/doctors/doc_c75c34ce-dc07-44d8-9c83-a6360bb0f538
+        name: GetByID
+        meta:
+          id: req_e21c484e05e54845b1540697137d8d75
+          created: 1758205615829
+          modified: 1758726618975
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047323
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/doctors/doc_c75c34ce-dc07-44d8-9c83-a6360bb0f538
+        name: Delete
+        meta:
+          id: req_d692589a62a1459d8cc61f89466263ba
+          created: 1758205615831
+          modified: 1758726738951
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047423
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/doctors/doc_c75c34ce-dc07-44d8-9c83-a6360bb0f538
+        name: Update
+        meta:
+          id: req_efe9367060d846f38a658b68658821e4
+          created: 1758205615833
+          modified: 1758726717215
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047523
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "specialization": "Yurak-qon tomir jarrohi",
+              "phone": "+998901234599"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/doctors/doc_c75c34ce-dc07-44d8-9c83-a6360bb0f538/patients
+        name: Get Doctor Patients
+        meta:
+          id: req_2799995f10de42bfa33cf11da64bd79f
+          created: 1758731727550
+          modified: 1758731792757
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047623
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Patients
+    meta:
+      id: fld_1d4020628bf4477db143d8b0d39d6ca9
+      created: 1758205792754
+      modified: 1758657266742
+      sortKey: -1758202955387
+      description: ""
+    children:
+      - url: http://localhost:3000/patients
+        name: Create
+        meta:
+          id: req_f6b126888c214c2c86d798084a04f934
+          created: 1758205792757
+          modified: 1758726065456
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047123
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "first_name": "Gulnoza",
+              "last_name": "Abdullayeva",
+              "birth_date": "1990-05-15",
+              "gender": "female",
+              "phone": "+998901234567",
+              "address": "Toshkent",
+              "blood_type": "O+"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/patients
+        name: GetAll
+        meta:
+          id: req_307e55492ae34cbaae16ff80233a865b
+          created: 1758205792760
+          modified: 1758727050949
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047223
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/patients/pat_9209a848-b293-44c1-b764-df26a321b3e2
+        name: GetByID
+        meta:
+          id: req_1886d5326f8b429cbe70a94e428917bc
+          created: 1758205792763
+          modified: 1758727142787
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047323
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/patients/pat_9209a848-b293-44c1-b764-df26a321b3e2
+        name: Delete
+        meta:
+          id: req_4576ef61025b42b89e65157b4c66e9f1
+          created: 1758205792765
+          modified: 1758732285646
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047423
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/patients/pat_9209a848-b293-44c1-b764-df26a321b3e2
+        name: Update
+        meta:
+          id: req_373f934e316e4ba0bee434f8fb3ee0b5
+          created: 1758205792767
+          modified: 1758727217992
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047523
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "address": "Toshkent, Mirzo Ulug'bek tumani",
+              "phone": "+998901234580"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/patients/pat_3d71afda-bcc3-4561-97e0-e79a7c2dcfec/medical-records
+        name: Patients medical records
+        meta:
+          id: req_8e4a0539418244d584a5b72036fa529b
+          created: 1758732090923
+          modified: 1758732160743
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047623
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/patients/pat_3d71afda-bcc3-4561-97e0-e79a7c2dcfec/prescriptions
+        name: Patients prescription
+        meta:
+          id: req_9b2567d6049a41f482f70d424aaa6f46
+          created: 1758732188476
+          modified: 1758732205306
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047610.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Medicines
+    meta:
+      id: fld_e0165b69e6414786b0add886e256f942
+      created: 1758657421838
+      modified: 1758731291449
+      sortKey: -1758202944871
+      description: ""
+    children:
+      - url: http://localhost:3000/medicines
+        name: Create
+        meta:
+          id: req_ff4bb15e36264643bdb186cec786a868
+          created: 1758657421840
+          modified: 1758726205620
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047123
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Paracetamol",
+              "manufacturer": "Local Pharma",
+              "price": 5000,
+              "stock_quantity": 5,
+              "prescription_required": false
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:7777/users
+        name: GetAll
+        meta:
+          id: req_075bbd7907b94566b7642b80fd7081ba
+          created: 1758657421843
+          modified: 1758657421843
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047223
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:7777/users/eca0d079-a59e-4315-83e3-decd696fa7f8
+        name: GetByID
+        meta:
+          id: req_29e041cfc5f54d96bb07b6aa36285ac5
+          created: 1758657421845
+          modified: 1758657421845
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047323
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:7777/users/eca0d079-a59e-4315-83e3-decd696fa7f8
+        name: Delete
+        meta:
+          id: req_35e73aa07267468c81fba2a400a900bf
+          created: 1758657421846
+          modified: 1758732259675
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047423
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:7777/users/eca0d079-a59e-4315-83e3-decd696fa7f8
+        name: Update
+        meta:
+          id: req_88e8c8a1b5af452399fc6545e5ae7102
+          created: 1758657421848
+          modified: 1758657421848
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047523
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "name": "Ali",
+              "age": 20,
+              "role": "user"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medicines/low-stock
+        name: GetLowStack
+        meta:
+          id: req_1eaad890bebc4105b7d7a21d30e7c82c
+          created: 1758657597630
+          modified: 1758658501347
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047173
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Medical records
+    meta:
+      id: fld_ead265db43714049a7448a1a60499e3c
+      created: 1758725281563
+      modified: 1758725281563
+      sortKey: -1758202939613
+      description: ""
+    children:
+      - url: http://localhost:3000/medical-records
+        name: Create
+        meta:
+          id: req_ec40e401ca9e4dc499bc815d3f9a3d96
+          created: 1758725281565
+          modified: 1758726173425
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047123
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "patient_id": "pat_3d71afda-bcc3-4561-97e0-e79a7c2dcfec",
+              "doctor_id": "doc_c75c34ce-dc07-44d8-9c83-a6360bb0f538",
+              "visit_date": "2024-01-15",
+              "diagnosis": "Gipertoniya",
+              "treatment": "Dori va parhez",
+              "status": "active"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medical-records
+        name: GetAll
+        meta:
+          id: req_15cb3bf179d444e8bf3fab952d1d369d
+          created: 1758725281566
+          modified: 1758727334905
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047223
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medical-records/rec_73895ad4-858f-434b-8205-b6e619fdac63
+        name: GetByID
+        meta:
+          id: req_aa5312bf97134c96a1db478c54b232bb
+          created: 1758725281567
+          modified: 1758727376312
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047323
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medical-records/rec_73895ad4-858f-434b-8205-b6e619fdac63
+        name: Delete
+        meta:
+          id: req_05c5c7eacc3948da9f2b6733406a4647
+          created: 1758725281568
+          modified: 1758730435262
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047423
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medical-records/rec_73895ad4-858f-434b-8205-b6e619fdac63
+        name: Update
+        meta:
+          id: req_f1b34654799c4a2dba6113e579e1204b
+          created: 1758725281569
+          modified: 1758729982516
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047523
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "patient_id": "pat_3d71afda-bcc3-4561-97e0-e79a7c2dcfec",
+              "doctor_id": "doc_c75c34ce-dc07-44d8-9c83-a6360bb0f538",
+              "visit_date": "2024-01-15",
+              "diagnosis": "Gipertoniya",
+              "treatment": "Dori va parhez",
+              "status": "active"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medicines/low-stock
+        name: GetLowStack
+        meta:
+          id: req_193b12caf4434ef6839de8942f94e27b
+          created: 1758725281570
+          modified: 1758725281570
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047173
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/doctors/doc_c75c34ce-dc07-44d8-9c83-a6360bb0f538/medical
+          records
+        name: Get Doctor Medical records
+        meta:
+          id: req_f0c8d358651b4609927f953754da8719
+          created: 1758731830370
+          modified: 1758731878456
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047623
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: GET
+          http://localhost:3000/medical-records/rec_73895ad4-858f-434b-8205-b6e619fdac63/prescriptions
+        name: Get Doctor Medical prescreptions
+        meta:
+          id: req_6770422dc61942b9a28f496072744d9d
+          created: 1758731929228
+          modified: 1758732021430
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047598
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Prescription
+    meta:
+      id: fld_c5e1758217e94bf8affaa5e49608a632
+      created: 1758725528617
+      modified: 1758725528617
+      sortKey: -1758202936984
+      description: ""
+    children:
+      - url: http://localhost:3000/prescriptions
+        name: Create
+        meta:
+          id: req_899aca83574c4031881844683e4ddccb
+          created: 1758725528621
+          modified: 1758725655686
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047123
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "medical_record_id": "rec_f0c8a3e7-e0d0-40b2-a294-187ea5d3fe1a",
+              "medicine_id": "med_65e8d19c-59c7-4537-a9a3-c8108b6b013e",
+              "dosage": "1 tabletka",
+              "frequency": "kuniga 2 marta",
+              "duration": "10 kun"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/prescriptions
+        name: GetAll
+        meta:
+          id: req_0a36c85837ad46df944803ac416d1a55
+          created: 1758725528625
+          modified: 1758730706724
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047223
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/prescriptions/pres_ea03c21f-f157-4523-b906-add439ad31c5
+        name: GetByID
+        meta:
+          id: req_b14bc1e84103463c9c7fcbf144fa1c35
+          created: 1758725528627
+          modified: 1758730802926
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047323
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/prescriptions/pres_ea03c21f-f157-4523-b906-add439ad31c5
+        name: Delete
+        meta:
+          id: req_8fea28ac70b346bd8c41ff09329ecfb6
+          created: 1758725528630
+          modified: 1758732327423
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047423
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/prescriptions/pres_ea03c21f-f157-4523-b906-add439ad31c5
+        name: Update
+        meta:
+          id: req_541c13e09b114223ac2099dab0d7bc23
+          created: 1758725528632
+          modified: 1758731195148
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047523
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "medical_record_id": "rec_f0c8a3e7-e0d0-40b2-a294-187ea5d3fe1a",
+              "medicine_id": "med_65e8d19c-59c7-4537-a9a3-c8108b6b013e",
+              "dosage": "1 tabletka",
+              "frequency": "kuniga 2 marta",
+              "duration": "10 kun"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/medicines/low-stock
+        name: GetLowStack
+        meta:
+          id: req_15716c05f8a24a6d946cb6655bbded51
+          created: 1758725528635
+          modified: 1758725528635
+          isPrivate: false
+          description: ""
+          sortKey: -1758203047173
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_a0592020f34abdfee8a0f595735b987ff55f7050
+    created: 1758202977153
+    modified: 1758202977153
+environments:
+  name: Base Environment
+  meta:
+    id: env_a0592020f34abdfee8a0f595735b987ff55f7050
+    created: 1758202977146
+    modified: 1758202977146
+    isPrivate: false
